@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScamSentry AI - Think Before You Click</title>
+<meta name="description" content="Paste a suspicious SMS or WhatsApp message and see the scam warning signs before you click or reply.">
+<link rel="icon" href="assets/shield.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/shield.svg" alt="" width="30" height="30"><span>ScamSentry AI</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#analyzer">Check a message</a><a href="#how">How it works</a><a href="#scams">Common scams</a><a href="#tips">Safety tips</a>
+  </nav>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Think Before You Click. Detect Before You Lose.</h1>
+    <p>Scam messages now look like real messages from your bank, courier or employer. Paste the message here and get a plain-English check of its warning signs before you tap a link or share an OTP.</p>
+    <p class="note">Works for SMS and WhatsApp. We never open the links in your message.</p>
+  </div>
+  <section class="analyzer" id="analyzer" aria-labelledby="azTitle">
+    <h2 id="azTitle">Check a message</h2>
+    <label for="sample">Try an example</label>
+    <select id="sample"><option value="">Choose a sample message...</option></select>
+    <label for="msg">Paste the message</label>
+    <textarea id="msg" rows="6" maxlength="2000" placeholder="Paste the SMS or WhatsApp message you received..."></textarea>
+    <div class="row"><span id="count" class="muted">0 / 2000</span><span id="err" class="err" role="alert"></span></div>
+    <div class="actions">
+      <button id="analyze" class="btn primary">Analyze message</button>
+      <button id="clear" class="btn ghost" type="button">Clear</button>
+    </div>
+    <div id="loading" class="loading" hidden aria-live="polite"><span class="spin"></span> Checking for scam warning signs...</div>
+    <div id="result" class="result" hidden aria-live="polite"></div>
+  </section>
+</section>
+
+<section class="band" id="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Paste</strong><span>Copy the suspicious SMS or WhatsApp message into the box.</span></li>
+    <li><strong>Analyze</strong><span>Google's Gemini AI reads the whole message, links, tone and requests, not just single keywords.</span></li>
+    <li><strong>Act safely</strong><span>See a risk level, the red flags, the exact phrases that worry us and what to do next.</span></li>
+  </ol>
+</section>
+
+<section class="band alt" id="scams">
+  <h2>Scams we look for</h2>
+  <div class="grid">
+    <article><h3>Bank and KYC</h3><p>"Your account will be blocked, update KYC now." Real banks do not ask for OTP or PIN by message.</p></article>
+    <article><h3>Courier and parcel</h3><p>A small "redelivery fee" through a strange link, used to steal card details.</p></article>
+    <article><h3>Fake job offers</h3><p>High pay for easy work, with a "registration fee" to start.</p></article>
+    <article><h3>Investment offers</h3><p>Guaranteed returns, "VIP groups" and pressure to deposit quickly.</p></article>
+    <article><h3>Fake officials</h3><p>Messages claiming to be police, CBI or tax officers, threatening arrest or penalty.</p></article>
+    <article><h3>Family impersonation</h3><p>"Hi Mum, this is my new number, please send money." Always call back on the old number.</p></article>
+  </div>
+</section>
+
+<section class="band" id="tips">
+  <h2>Safety tips</h2>
+  <ul class="tips">
+    <li>Never share your OTP, PIN, CVV or password. No bank or government office needs them by message or call.</li>
+    <li>Pressure to act in minutes is a warning sign in itself. Stop and breathe.</li>
+    <li>Do not tap links in unexpected messages. Open the official app or type the website yourself.</li>
+    <li>Real jobs do not charge you a fee to start working.</li>
+    <li>If money is lost, call 1930 (India's cyber crime helpline) quickly and report at cybercrime.gov.in.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <p><strong>Disclaimer:</strong> ScamSentry AI gives an assessment of warning signs, not a guarantee. The score is not a statistical probability of fraud, and no message can be confirmed safe. AI can make mistakes. When in doubt, contact the organisation through its official channels.</p>
+  <p class="muted">Built for PromptWars x Quad Bengaluru, Fraud Shield challenge.</p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
